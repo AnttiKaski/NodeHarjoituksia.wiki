@@ -20,10 +20,10 @@ Harjoituksessa luodaan palvelin, joka käyttää Express-palvelinkirjastoa ja ma
 
 Projektia varten luodaan hakemistorakenne:
 
-== public-hakemisto projektin (repositorion) juurihakemistoon
-== public-hakemiston alle hakemistot: css, javascript, images ja icons
-== views-hakemisto projektin juurihakemistoon
-== views-hakemiston alle layouts-hakemisto
+ public-hakemisto projektin (repositorion) juurihakemistoon
+ public-hakemiston alle hakemistot: css, javascript, images ja icons
+ views-hakemisto projektin juurihakemistoon
+ views-hakemiston alle layouts-hakemisto
 
 
 
